@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Navneet Khanna | IITRAM</title>
+<meta name="description" content="Academic homepage of Navneet Khanna, Associate Professor of Mechanical and Aerospace Engineering at IITRAM, Ahmedabad.">
+<style>
+:root{--bg:#ffffff;--alt:#f6f7f9;--text:#1b2430;--muted:#657080;--accent:#1d4f91;--line:#e3e6eb;color-scheme:light;box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161c;--alt:#171d25;--text:#e6eaf0;--muted:#9aa5b4;--accent:#82b4f2;--line:#28313d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12161c;--alt:#171d25;--text:#e6eaf0;--muted:#9aa5b4;--accent:#82b4f2;--line:#28313d;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.w{max-width:960px;margin:0 auto;padding:0 28px}
+
+header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-weight:700;color:var(--text);letter-spacing:-.01em}
+.brand:hover{text-decoration:none}
+nav{display:flex;gap:26px}
+nav a{color:var(--muted);font-size:15px;font-weight:500}
+nav a:hover{color:var(--accent);text-decoration:none}
+
+section{padding:72px 0}
+section.alt{background:var(--alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font:700 30px/1.2 Georgia,"Times New Roman",serif;margin:0 0 8px;letter-spacing:-.01em}
+.lede{color:var(--muted);margin:0 0 36px;max-width:640px}
+h3{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:44px 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+h3:first-of-type{margin-top:0}
+
+.hero{padding:80px 0 64px}
+.hero .w{display:grid;grid-template-columns:1fr 240px;gap:64px;align-items:center}
+.role{color:var(--accent);font-weight:600;font-size:15px;margin:0 0 12px}
+h1{font:700 clamp(36px,5.5vw,52px)/1.1 Georgia,"Times New Roman",serif;margin:0 0 22px;letter-spacing:-.02em}
+.hero p{color:var(--muted);margin:0 0 14px;max-width:560px}
+.actions{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 20px;border-radius:8px;border:1px solid var(--line);color:var(--text);font-weight:600;font-size:15px;background:var(--bg)}
+.btn:hover{border-color:var(--accent);text-decoration:none}
+.btn.p{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.photo{width:240px;height:300px;border-radius:12px;background:var(--alt);border:1px solid var(--line);overflow:hidden;display:grid;place-items:center;font:700 56px Georgia,serif;color:var(--muted)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.facts div{padding:18px 20px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts dt{font-size:12px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.facts dd{margin:0;font-size:15px;font-weight:500;word-break:break-word}
+
+.list{list-style:none;margin:0;padding:0}
+.list li{position:relative;padding:0 0 12px 22px}
+.list li::before{content:"";position:absolute;left:2px;top:.8em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+
+.item{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.item .y{color:var(--muted);font-size:15px;font-variant-numeric:tabular-nums;padding-top:1px}
+.item .t{font-weight:600;line-height:1.45;display:block}
+.item .a{display:block;color:var(--muted);font-size:15px;margin-top:3px}
+.item .v{display:block;font-size:14px;color:var(--text);margin-top:3px;font-style:italic}
+.more{margin:0;padding:0;list-style:none}
+.more li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.more li:last-child{border-bottom:0}
+
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact h4{margin:0 0 6px;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.contact p{margin:0 0 22px}
+.links{display:flex;flex-wrap:wrap;gap:8px 20px}
+footer{padding:28px 0;color:var(--muted);font-size:14px}
+
+@media(max-width:780px){
+ .w{padding:0 20px}
+ section{padding:52px 0}
+ .hero{padding:44px 0 40px}
+ .hero .w{grid-template-columns:1fr;gap:28px}
+ .photo{order:-1;width:170px;height:212px}
+ .facts{grid-template-columns:1fr 1fr}
+ .facts div:nth-child(2){border-right:0}
+ .facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .item{grid-template-columns:1fr;gap:4px}
+ .contact{grid-template-columns:1fr;gap:0}
+ .brand{display:none}
+ nav{gap:18px;overflow-x:auto;width:100%;justify-content:space-between}
+}
+</style>
+</head>
+<body>
+
+<header><div class="w">
+<a class="brand" href="#home">Navneet Khanna</a>
+<nav><a href="#home">Home</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#students">Students</a><a href="#talks">Talks</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<section class="hero" id="home"><div class="w">
+<div>
+<p class="role">Associate Professor, Mechanical and Aerospace Engineering</p>
+<h1>Navneet Khanna</h1>
+<p>Associate Professor at IITRAM, Ahmedabad, and Associate Dean (Career Development and Promotion of Innovation and Industrial Research). My research is on sustainable manufacturing: machining of aerospace materials using cryogenic, MQL and hybrid cooling, additive manufacturing, and life cycle assessment.</p>
+<p>Ph.D., BITS Pilani (2013). Listed among the World’s Top 2% Scientists (Stanford–Elsevier) in 2021, 2022, 2023, 2024 and 2025.</p>
+<div class="actions"><a class="btn p" href="#publications">View publications</a><a class="btn" href="#contact">Contact</a></div>
+</div>
+<div class="photo" id="ph"><img src="https://iitram.ac.in/upload/employee/common/Navneet_Khanna.jpg" alt="Portrait of Navneet Khanna" referrerpolicy="no-referrer" onerror="this.remove();document.getElementById('ph').textContent='NK'"></div>
+</div>
+</section>
+
+<section class="alt" id="research"><div class="w">
+<h2>Research</h2>
+<h3>Interests</h3>
+<ul class="list">
+<li>Machinability of titanium and nickel alloys (Ti-6Al-4V, Inconel 718, Nimonic 90) for aerospace components</li>
+<li>Cryogenic (LN₂, LCO₂), minimum quantity lubrication and hybrid cryo-lubrication machining, including ultrasonic-assisted turning</li>
+<li>Design and development of indigenous cryogenic machining facilities (SERB-funded)</li>
+<li>Life cycle, energy and cost assessment of machining processes</li>
+<li>Additive manufacturing, and machining of additively manufactured alloys</li>
+<li>Drilling of CFRP composites and fiber metal laminates; biodegradable packaging</li>
+</ul>
+<h3>Books and editorial work</h3>
+<ul class="list">
+<li><i>Sustainable Materials and Manufacturing Technologies</i>, CRC Press (with K. K. Gajrani, K. Giasin and J. P. Davim)</li>
+<li>Co-editor, <i>Advances in Sustainable Machining and Manufacturing Processes</i></li>
+<li>Co-editor, <i>Biodegradable Composites for Packaging Applications</i></li>
+<li>Guest editor, <i>International Journal on Interactive Design and Manufacturing</i>: special issue on smart and sustainable machining solutions</li>
+</ul>
+</div></section>
+
+<section id="publications"><div class="w">
+<h2>Publications</h2>
+<p class="lede">Selected publications.</p>
+
+<h3>Journal articles</h3>
+<div class="item"><div class="y">2024</div><div><span class="t">Comparison of VT-20 alloy drilling performance under dry, MQL, EMQL, and hybrid nanoparticle assisted EMQL conditions</span><span class="a">P. Shah, A. K. Singla, N. Khanna, Ş. Şirin</span><span class="v">Tribology International</span></div></div>
+<div class="item"><div class="y">2023</div><div><span class="t">Machinability analysis for drilling Ti6Al4V ELI under sustainable techniques: EMQL vs LCO₂</span><span class="a">N. Kashyap, S. Palanisamy, N. Khanna, K. Gannavarapu</span><span class="v">Tribology International</span></div></div>
+<div class="item"><div class="y">2023</div><div><span class="t">Design for sustainable additive manufacturing: A review</span><span class="a">H. Hegab, N. Khanna, N. Monib, A. Salem</span><span class="v">Sustainable Materials and Technologies, 35, e00576</span></div></div>
+<div class="item"><div class="y">2023</div><div><span class="t">Toward sustainable future: Strategies, indicators, and challenges for implementing sustainable production systems</span><span class="a">H. Hegab, I. Shaban, M. Jamil, N. Khanna</span><span class="v">Sustainable Materials and Technologies, 36, e00617</span></div></div>
+<div class="item"><div class="y">2023</div><div><span class="t">Sustainability analysis of new hybrid cooling/lubrication strategies during machining Ti6Al4V and Inconel 718 alloys</span><span class="a">N. Khanna et al.</span></div></div>
+<div class="item"><div class="y">2022</div><div><span class="t">Sustainable cooling strategies to reduce tool wear, power consumption and surface roughness during ultrasonic assisted turning of Ti-6Al-4V</span><span class="a">J. Airao, C. K. Nirala, R. Bertolini, G. M. Krolczyk, N. Khanna</span><span class="v">Tribology International, 169, 107494</span></div></div>
+<div class="item"><div class="y">2022</div><div><span class="t">Resource saving by optimization and machining environments for sustainable manufacturing: A review and future prospects</span><span class="a">D. Y. Pimenov, M. Mia, M. K. Gupta, A. R. Machado, G. Pintaude, D. R. Unune, N. Khanna et al.</span><span class="v">Renewable and Sustainable Energy Reviews, 166, 112660</span></div></div>
+<div class="item"><div class="y">2021</div><div><span class="t">Comprehensive analysis of tool wear, tool life, surface roughness, costing and carbon emissions in turning Ti–6Al–4V titanium alloy: Cryogenic versus wet machining</span><span class="a">C. Agrawal, J. Wadhwa, A. Pitroda, C. I. Pruncu, M. Sarikaya, N. Khanna</span><span class="v">Tribology International, 153, 106597</span></div></div>
+<div class="item"><div class="y">2021</div><div><span class="t">Review on design and development of cryogenic machining setups for heat resistant alloys and composites</span><span class="a">N. Khanna, C. Agrawal, D. Y. Pimenov, A. K. Singla, A. R. Machado et al.</span><span class="v">Journal of Manufacturing Processes, 68, 398–422</span></div></div>
+<div class="item"><div class="y">2021</div><div><span class="t">Review on machining of additively manufactured nickel and titanium alloys</span><span class="a">N. Khanna, K. Zadafiya, T. Patel, Y. Kaynak, R. A. R. Rashid, A. Vafadar</span><span class="v">Journal of Materials Research and Technology, 15, 3192–3221</span></div></div>
+<div class="item"><div class="y">2021</div><div><span class="t">Selective laser melting of Ti6Al4V alloy: Process parameters, defects and post-treatments</span><span class="a">A. K. Singla, M. Banerjee, A. Sharma, J. Singh, A. Bansal, M. K. Gupta, N. Khanna et al.</span><span class="v">Journal of Manufacturing Processes, 64, 161–187</span></div></div>
+<div class="item"><div class="y">2020</div><div><span class="t">Comparative analysis of dry, flood, MQL and cryogenic CO₂ techniques during the machining of 15-5-PH SS alloy</span><span class="a">N. Khanna, P. Shah</span><span class="v">Tribology International, 146, 106196</span></div></div>
+<div class="item"><div class="y">2020</div><div><span class="t">Comprehensive machining analysis to establish cryogenic LN₂ and LCO₂ as sustainable cooling and lubrication techniques</span><span class="a">P. Shah, N. Khanna, C. Agrawal</span><span class="v">Tribology International, 148, 106314</span></div></div>
+<div class="item"><div class="y">2020</div><div><span class="t">Tool wear and hole quality evaluation in cryogenic drilling of Inconel 718 superalloy</span><span class="a">N. Khanna, C. Agrawal, M. K. Gupta, Q. Song</span><span class="v">Tribology International, 143, 106084</span></div></div>
+<div class="item"><div class="y">2020</div><div><span class="t">Sustainability and machinability improvement of Nimonic-90 using indigenously developed green hybrid machining technology</span><span class="a">N. Khanna et al.</span><span class="v">Journal of Cleaner Production, 263, 121402</span></div></div>
+<div class="item"><div class="y">2020</div><div><span class="t">Inconel 718 machining performance evaluation using indigenously developed hybrid machining facilities: experimental investigation and sustainability assessment</span><span class="a">H. Hegab, N. Khanna, P. Shah, C. Agrawal</span><span class="v">International Journal of Advanced Manufacturing Technology</span></div></div>
+<div class="item"><div class="y">2015</div><div><span class="t">Design-of-experiments application in machining titanium alloys for aerospace structural components</span><span class="a">N. Khanna, J. P. Davim</span><span class="v">Measurement, 61, 280–290</span></div></div>
+
+<h3>Additional papers</h3>
+<ul class="more">
+<li>Lubrication-driven surface and tool performance in sustainable machining of additively manufactured nickel superalloy</li>
+<li>Effect of combined cryogenic cooling and minimum quantity lubrication on machining characteristics of SS 316L</li>
+<li>In pursuit of sustainability in machining thin walled α-titanium tubes: an industry supported study</li>
+<li>In pursuit of sustainable cutting fluid strategy for machining Ti-6Al-4V using life cycle analysis</li>
+<li>Comprehensive experimental analysis and sustainability assessment of machining Nimonic 90 using ultrasonic-assisted turning facility</li>
+<li>Novel use of ultrasonic-assisted turning in conjunction with cryogenic and lubrication techniques to analyze the machinability of Inconel 718</li>
+<li>Tool wear reduction in machining Inconel 718 by using novel sustainable cryo-lubrication techniques</li>
+<li>Measurement and evaluation of hole attributes for drilling CFRP composites using an indigenously developed cryogenic machining facility</li>
+<li>A review on cryogenic machining of super alloys used in aerospace industry</li>
+<li>Effect of hybrid machining techniques on machining performance of in-house developed Mg-PMMC</li>
+</ul>
+
+<h3>Book chapters</h3>
+<div class="item"><div class="y">2019</div><div><span class="t">Titanium Machining Using Indigenously Developed Sustainable Cryogenic Machining Facility</span><span class="a">N. Khanna, C. Agrawal</span><span class="v">Materials Forming, Machining and Post Processing, Springer, pp. 183–205</span></div></div>
+<div class="item"><div class="y">Book</div><div><span class="t">Energy and economic assessment of machining Ti-6Al-4V in cryo-MQL environment</span><span class="a">N. Lahari, N. Khanna, K. K. Gajrani</span><span class="v">Sustainable Materials and Manufacturing Technologies, CRC Press</span></div></div>
+
+<h3>Patent</h3>
+<div class="item"><div class="y">2017</div><div><span class="t">Zero vapor loss integrated cryogen phase separator</span><span class="a">N. Khanna, C. Agrawal, V. Joshi</span><span class="v">Indian Patent Application 201721031291 A</span></div></div>
+
+</div></section>
+
+<section class="alt" id="students"><div class="w">
+<h2>Students and experience</h2>
+<h3>Ph.D. supervision (completed)</h3>
+<div class="item"><div class="y">2022</div><div><span class="t">Prassan Shah</span><span class="a">Sustainable Cooling and Lubrication Techniques for Machining Hard-to-Cut Materials</span></div></div>
+<div class="item"><div class="y">2021</div><div><span class="t">Chetan Agrawal</span><span class="a">Sustainable Machining Solutions for Difficult-to-Cut Materials using Cryogenic Coolant</span></div></div>
+<h3>Positions and education</h3>
+<div class="item"><div class="y">2014 – present</div><div><span class="t">Associate Professor, IITRAM</span><span class="a">Department Coordinator, Mechanical Engineering (2017–2020); Coordinator, Siemens Centre of Excellence</span></div></div>
+<div class="item"><div class="y">2020 – 2022</div><div><span class="t">Adjunct Faculty (on invitation), IIT Gandhinagar</span></div></div>
+<div class="item"><div class="y">Before 2014</div><div><span class="t">Assistant Professor, BITS Pilani</span></div></div>
+<div class="item"><div class="y">2013</div><div><span class="t">Ph.D., BITS Pilani</span><span class="a">Selected Experimental Studies on Machinability of Ti54M, Ti10.2.3, Ti5553 and Ti6Al4V Titanium Alloys</span></div></div>
+<div class="item"><div class="y">2009</div><div><span class="t">M.E., BITS Pilani</span></div></div>
+</div></section>
+
+<section id="talks"><div class="w">
+<h2>Invited talks</h2>
+<div class="item"><div class="y">2024</div><div><span class="t">Keynote: Aerospace Materials, Machining Challenges and Sustainable Solutions</span><span class="a">ICEMSMCI-2024, Chitkara University</span></div></div>
+<div class="item"><div class="y">2024</div><div><span class="t">Plenary talk (online)</span><span class="a">AEMTA-2024, SLIET Longowal</span></div></div>
+<div class="item"><div class="y">Mar 2024</div><div><span class="t">Horizon Seminar Series</span><span class="a">BITS Pilani, K K Birla Goa Campus</span></div></div>
+<div class="item"><div class="y">May 2023</div><div><span class="t">Development of Sustainable Machining Technologies for Aerospace Materials (online)</span><span class="a">Swinburne University of Technology, Australia</span></div></div>
+</div></section>
+
+<section class="alt" id="contact"><div class="w">
+<h2>Get in touch</h2>
+<div class="contact">
+<div><h4>Email</h4><p><a href="mailto:navneetkhanna@iitram.ac.in">navneetkhanna@iitram.ac.in</a></p>
+<h4>Office</h4><p>Advanced Manufacturing Laboratory<br>Mechanical and Aerospace Engineering, IITRAM<br>Near Khokhara Circle, Maninagar (East)<br>Ahmedabad, Gujarat 380026</p></div>
+<div><h4>Profiles</h4><div class="links"><a href="https://scholar.google.com/citations?user=mu4sfIYAAAAJ">Google Scholar</a><a href="https://orcid.org/0000-0002-8094-4604">ORCID</a><a href="https://iitram.irins.org/profile/328166">IRINS</a><a href="https://www.linkedin.com/in/navneetkhanna/">LinkedIn</a><a href="https://iitram.ac.in/empdetail/17">IITRAM profile</a></div></div>
+</div></div></section>
+
+<footer><div class="w">© 2026 Navneet Khanna · IITRAM, Ahmedabad</div></footer>
+</body>
+</html>
